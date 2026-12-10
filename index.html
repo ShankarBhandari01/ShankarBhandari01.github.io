@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shankar Bhandari — Android Developer</title>
-<meta name="description" content="Shankar Bhandari — Android developer building Kotlin & Jetpack Compose apps.">
+<title>Shankar Bhandari — Software Engineer</title>
+<meta name="description" content="Shankar Bhandari — Software engineer: full-stack, data & geospatial. Kotlin, Python, TypeScript.">
 <style>
 :root{--bg:#fff;--fg:#0f172a;--mut:#64748b;--card:#f1f5f9;--bd:#e2e8f0;--ac:#6366f1}
 [data-t=dark]{--bg:#0b1020;--fg:#e5e7eb;--mut:#94a3b8;--card:#131a30;--bd:#1f2a48;--ac:#818cf8}
@@ -24,7 +24,7 @@ section{padding:72px 0}h2{font-size:28px;margin:0 0 24px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:var(--card);border:1px solid var(--bd);padding:4px 12px;border-radius:99px;font-size:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:22px}
-.card h3{margin:0 0 8px}.card p{color:var(--mut);margin:0 0 14px}
+.card h3{margin:0 0 8px}.card a{color:var(--ac)}.card p{color:var(--mut);margin:0 0 14px}
 .skills h4{margin:0 0 10px;color:var(--mut);font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.05em}
 footer{border-top:1px solid var(--bd);padding:24px 0;color:var(--mut);font-size:14px}
 @media(max-width:560px){nav a.h{display:none}section{padding:52px 0}}
@@ -32,47 +32,60 @@ footer{border-top:1px solid var(--bd);padding:24px 0;color:var(--mut);font-size:
 </head>
 <body>
 <header><div class="w"><nav>
-<b>SB</b><a class="h" href="#about">About</a><a class="h" href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<b>SB</b><a class="h" href="#experience">Experience</a><a href="#projects">Projects</a><a class="h" href="#skills">Skills</a><a href="#contact">Contact</a>
 <button id="t" aria-label="Toggle theme">🌓</button></nav></div></header>
 
 <main class="w">
 <section class="hero">
-<h1>Hi, I'm <span>Shankar Bhandari</span>.<br>I build Android apps.</h1>
-<p>Android developer working with Kotlin, Jetpack Compose and clean, modular architecture. Open to new opportunities.</p>
+<h1>Hi, I'm <span>Shankar Bhandari</span>.<br>Software engineer.</h1>
+<p>Full-stack, data &amp; geospatial. 3+ years commercial experience, MSc Data Science, First Class BSc Computing. Based in the UK with full right to work.</p>
 <a class="btn" href="#contact">Get in touch</a><a class="btn o" href="#projects">See my work</a>
-<!-- TODO: add resume.pdf next to this file and uncomment -->
-<!-- <a class="btn o" href="resume.pdf">Résumé</a> -->
 </section>
 
 <section id="about"><h2>About</h2>
-<p>I'm a software developer focused on native Android. I design multi-module apps with Compose, Hilt and Room, integrate payments, maps and REST APIs, and care about code that stays maintainable. I also work with Python and machine learning.</p>
-<!-- TODO: add years of experience, current role/university, location -->
-</section>
+<p>I build software that turns environmental data into decisions. My agricultural early-warning platform ingests Sentinel-2 and Sentinel-1 imagery with ERA5 data and serves calibrated crop-risk forecasts from a FastAPI service on Google Cloud. Commercially, I led a team of five delivering a retail POS system now running in 5,000+ stores, and I work across TypeScript front-ends, Kotlin and Python services, data modelling and deployment.</p></section>
 
-<section id="skills" class="skills"><h2>Skills</h2><div class="grid">
-<div><h4>Android</h4><div class="chips"><span>Kotlin</span><span>Jetpack Compose</span><span>Material 3</span><span>Hilt</span><span>Room</span><span>Navigation</span><span>Coil</span></div></div>
-<div><h4>Integrations</h4><div class="chips"><span>REST APIs</span><span>Stripe</span><span>Google Maps</span><span>MapLibre</span><span>OSMDroid</span><span>Location services</span></div></div>
-<div><h4>Other</h4><div class="chips"><span>Python</span><span>Machine Learning</span><span>Docker</span><span>Kubernetes</span><span>Git</span></div></div>
+<section id="experience"><h2>Experience</h2><div class="grid">
+<article class="card"><h3>Software Developer</h3><p><b>Grub Direct Ltd</b> · Jan 2026 – Present</p>
+<p>Porting a React Native POS app to native Android for EPOS terminals: thermal and kitchen printing, cash drawer, offline-first sync, and human-reviewed agent-assisted development.</p></article>
+<article class="card"><h3>Freelance Software Developer</h3><p><b>Ravintola 14 Peaks, Helsinki</b> · Jan 2025 – Present</p>
+<p>Live restaurant platform: bilingual menus, online ordering, reservations and real-time order tracking (Socket.IO + Redis, JWT, CSRF, Jest, GitHub Actions).</p></article>
+<article class="card"><h3>Android Developer</h3><p><b>SM BizSoft, Nepal</b> · Feb – Sep 2024</p>
+<p>Kotlin, Compose, MVVM and Hilt apps with offline caching tuned for low-end devices; Agile, code review and CI/CD.</p></article>
+<article class="card"><h3>Android Developer</h3><p><b>IMS Software, Nepal</b> · Mar 2022 – Jan 2024</p>
+<p>Led 5 developers through 10+ releases (~90% stability gain). Delivered BPOS, a GST-compliant POS used in 5,000+ stores; TDD cut production issues ~30%.</p></article>
 </div></section>
 
 <section id="projects"><h2>Projects</h2><div class="grid">
-<article class="card"><h3>RotaPredictionApp</h3>
-<p>Multi-module Android app (login, home, core data/domain/UI modules) with Compose UI, Room storage, maps, location and Stripe payments.</p>
-<div class="chips"><span>Kotlin</span><span>Compose</span><span>Hilt</span><span>Room</span></div></article>
-<article class="card"><h3>FutsalManager</h3>
-<p>Android app for managing futsal bookings and teams.</p><!-- TODO: confirm description & features -->
-<div class="chips"><span>Kotlin</span><span>Android</span></div></article>
-<article class="card"><h3>MindSense</h3>
-<p>Android project exploring mental-wellbeing features.</p><!-- TODO: confirm description -->
-<div class="chips"><span>Android</span></div></article>
-</div>
-<p style="margin-top:20px"><a href="https://github.com/ShankarBhandari01">More on GitHub →</a></p></section>
+<article class="card"><h3>FarmerXential</h3>
+<p>Live multi-tenant SaaS early-warning platform for agricultural extension services across Sub-Saharan Africa. Kotlin Sentinel-2 tile server (NDVI, NDWI, cloud masking) with caching, rate limiting and single-flight coalescing, plus a CesiumJS 3D globe and Leaflet risk maps.</p>
+<div class="chips"><span>Kotlin</span><span>WebFlux</span><span>Next.js</span><span>PostgreSQL</span><span>GCP</span></div>
+<p style="margin-top:14px"><a href="https://app.lalishank.com">app.lalishank.com →</a></p></article>
+<article class="card"><h3>AgroTech ML Service</h3>
+<p>FastAPI inference service splitting risk into hazard × exposure × vulnerability. Calibrated gradient boosting trained on 7,527 samples across 185 sites, evaluated with spatially blocked splits and beating persistence on ranking (0.69 vs 0.46).</p>
+<div class="chips"><span>Python</span><span>FastAPI</span><span>scikit-learn</span><span>GCP</span></div>
+<p style="margin-top:14px"><a href="https://github.com/ShankarBhandari01/AgroTech-ml-service">GitHub →</a></p></article>
+</div></section>
+
+<section id="skills" class="skills"><h2>Skills</h2><div class="grid">
+<div><h4>Languages</h4><div class="chips"><span>Python</span><span>TypeScript</span><span>Kotlin</span><span>Java</span><span>JavaScript</span><span>SQL</span></div></div>
+<div><h4>Web &amp; Back-end</h4><div class="chips"><span>React</span><span>Next.js</span><span>Tailwind</span><span>Spring Boot / WebFlux</span><span>FastAPI</span><span>Node.js</span><span>Redis</span><span>Socket.IO</span></div></div>
+<div><h4>Android</h4><div class="chips"><span>Jetpack Compose</span><span>MVVM</span><span>Hilt</span><span>Room</span><span>Retrofit</span><span>EPOS hardware</span></div></div>
+<div><h4>Data &amp; ML</h4><div class="chips"><span>pandas</span><span>scikit-learn</span><span>TensorFlow</span><span>PyTorch</span><span>Calibration</span></div></div>
+<div><h4>Geospatial</h4><div class="chips"><span>Sentinel-1/2</span><span>ERA5</span><span>STAC</span><span>CesiumJS</span><span>Leaflet</span><span>GeoJSON</span></div></div>
+<div><h4>Cloud &amp; DevOps</h4><div class="chips"><span>Google Cloud</span><span>Docker</span><span>GitHub Actions</span><span>Linux</span><span>PostgreSQL</span><span>MongoDB</span></div></div>
+</div></section>
+
+<section id="education"><h2>Education</h2><div class="grid">
+<article class="card"><h3>MSc Data Science</h3><p>Coventry University · 2024 – 2025</p></article>
+<article class="card"><h3>BSc (Hons) Computing, First Class</h3><p>Coventry University · 2018 – 2022</p></article>
+</div></section>
 
 <section id="contact"><h2>Contact</h2>
 <p>Hiring or want to chat? Reach out:</p>
 <a class="btn" href="mailto:iamshankarbhandari@gmail.com">Email me</a>
+<a class="btn o" href="https://www.linkedin.com/in/shankarbhandari2057">LinkedIn</a>
 <a class="btn o" href="https://github.com/ShankarBhandari01">GitHub</a>
-<!-- TODO: add LinkedIn link -->
 </section>
 </main>
 <footer><div class="w">© <span id="y"></span> Shankar Bhandari</div></footer>
