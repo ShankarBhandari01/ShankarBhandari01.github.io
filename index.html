@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shankar Bhandari — Android Developer</title>
+<meta name="description" content="Shankar Bhandari — Android developer building Kotlin & Jetpack Compose apps.">
+<style>
+:root{--bg:#fff;--fg:#0f172a;--mut:#64748b;--card:#f1f5f9;--bd:#e2e8f0;--ac:#6366f1}
+[data-t=dark]{--bg:#0b1020;--fg:#e5e7eb;--mut:#94a3b8;--card:#131a30;--bd:#1f2a48;--ac:#818cf8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg)}
+a{color:inherit}
+.w{max-width:960px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd);z-index:9}
+nav{display:flex;align-items:center;gap:18px;height:56px}
+nav b{margin-right:auto}nav a{text-decoration:none;color:var(--mut);font-size:15px}nav a:hover{color:var(--ac)}
+button{background:none;border:1px solid var(--bd);color:var(--fg);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:16px}
+section{padding:72px 0}h2{font-size:28px;margin:0 0 24px}
+.hero{padding:110px 0 80px}.hero h1{font-size:clamp(34px,7vw,60px);line-height:1.1;margin:0 0 16px}
+.hero h1 span{color:var(--ac)}.hero p{color:var(--mut);max-width:560px;font-size:18px}
+.btn{display:inline-block;padding:10px 20px;border-radius:10px;background:var(--ac);color:#fff;text-decoration:none;margin:8px 8px 0 0}
+.btn.o{background:none;border:1px solid var(--bd);color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:var(--card);border:1px solid var(--bd);padding:4px 12px;border-radius:99px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px}.card p{color:var(--mut);margin:0 0 14px}
+.skills h4{margin:0 0 10px;color:var(--mut);font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.05em}
+footer{border-top:1px solid var(--bd);padding:24px 0;color:var(--mut);font-size:14px}
+@media(max-width:560px){nav a.h{display:none}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header><div class="w"><nav>
+<b>SB</b><a class="h" href="#about">About</a><a class="h" href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<button id="t" aria-label="Toggle theme">🌓</button></nav></div></header>
+
+<main class="w">
+<section class="hero">
+<h1>Hi, I'm <span>Shankar Bhandari</span>.<br>I build Android apps.</h1>
+<p>Android developer working with Kotlin, Jetpack Compose and clean, modular architecture. Open to new opportunities.</p>
+<a class="btn" href="#contact">Get in touch</a><a class="btn o" href="#projects">See my work</a>
+<!-- TODO: add resume.pdf next to this file and uncomment -->
+<!-- <a class="btn o" href="resume.pdf">Résumé</a> -->
+</section>
+
+<section id="about"><h2>About</h2>
+<p>I'm a software developer focused on native Android. I design multi-module apps with Compose, Hilt and Room, integrate payments, maps and REST APIs, and care about code that stays maintainable. I also work with Python and machine learning.</p>
+<!-- TODO: add years of experience, current role/university, location -->
+</section>
+
+<section id="skills" class="skills"><h2>Skills</h2><div class="grid">
+<div><h4>Android</h4><div class="chips"><span>Kotlin</span><span>Jetpack Compose</span><span>Material 3</span><span>Hilt</span><span>Room</span><span>Navigation</span><span>Coil</span></div></div>
+<div><h4>Integrations</h4><div class="chips"><span>REST APIs</span><span>Stripe</span><span>Google Maps</span><span>MapLibre</span><span>OSMDroid</span><span>Location services</span></div></div>
+<div><h4>Other</h4><div class="chips"><span>Python</span><span>Machine Learning</span><span>Docker</span><span>Kubernetes</span><span>Git</span></div></div>
+</div></section>
+
+<section id="projects"><h2>Projects</h2><div class="grid">
+<article class="card"><h3>RotaPredictionApp</h3>
+<p>Multi-module Android app (login, home, core data/domain/UI modules) with Compose UI, Room storage, maps, location and Stripe payments.</p>
+<div class="chips"><span>Kotlin</span><span>Compose</span><span>Hilt</span><span>Room</span></div></article>
+<article class="card"><h3>FutsalManager</h3>
+<p>Android app for managing futsal bookings and teams.</p><!-- TODO: confirm description & features -->
+<div class="chips"><span>Kotlin</span><span>Android</span></div></article>
+<article class="card"><h3>MindSense</h3>
+<p>Android project exploring mental-wellbeing features.</p><!-- TODO: confirm description -->
+<div class="chips"><span>Android</span></div></article>
+</div>
+<p style="margin-top:20px"><a href="https://github.com/ShankarBhandari01">More on GitHub →</a></p></section>
+
+<section id="contact"><h2>Contact</h2>
+<p>Hiring or want to chat? Reach out:</p>
+<a class="btn" href="mailto:iamshankarbhandari@gmail.com">Email me</a>
+<a class="btn o" href="https://github.com/ShankarBhandari01">GitHub</a>
+<!-- TODO: add LinkedIn link -->
+</section>
+</main>
+<footer><div class="w">© <span id="y"></span> Shankar Bhandari</div></footer>
+<script>
+const r=document.documentElement,s=localStorage.t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+r.dataset.t=s;t.onclick=()=>localStorage.t=r.dataset.t=r.dataset.t==='dark'?'light':'dark';
+y.textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
