@@ -32,7 +32,7 @@ footer{border-top:1px solid var(--bd);padding:24px 0;color:var(--mut);font-size:
 </head>
 <body>
 <header><div class="w"><nav>
-<b>SB</b><a class="h" href="#experience">Experience</a><a href="#projects">Projects</a><a class="h" href="#skills">Skills</a><a class="h" href="#education">Education</a><a href="#contact">Contact</a>
+<b>SB</b><a class="h" href="#experience">Experience</a><a href="#projects">Projects</a><a class="h" href="#research">Research</a><a class="h" href="#skills">Skills</a><a href="#contact">Contact</a>
 <button id="t" aria-label="Toggle theme">🌓</button></nav></div></header>
 
 <main class="w">
@@ -47,6 +47,13 @@ footer{border-top:1px solid var(--bd);padding:24px 0;color:var(--mut);font-size:
 <p>Commercially I led a team of five delivering a retail POS system now running in 5,000+ stores, and I work across the full stack: TypeScript front-ends, Kotlin and Python services, relational data modelling and deployment.</p>
 <div class="stats">
 <div><b>3+</b>years commercial experience</div><div><b>5,000+</b>stores run my POS system</div><div><b>5</b>developers led</div><div><b>7,527</b>samples in my ML model</div></div></section>
+
+<section id="strengths"><h2>How I work</h2><div class="grid">
+<article class="card"><h3>End-to-end ownership</h3><p>From requirements and data modelling to deployment and support. I run FarmerXential and the 14 Peaks platform as sole developer, in production and in daily use.</p></article>
+<article class="card"><h3>Architecture &amp; reliability</h3><p>Reactive non-blocking back-ends, multi-tenant isolation, audit trails, RBAC, caching, rate limiting and graceful degradation, designed so systems stay cheap and safe under load.</p></article>
+<article class="card"><h3>Leadership &amp; quality</h3><p>Led a team of five through 10+ releases, introduced TDD (~30% fewer production issues), ran code reviews and CI/CD, and keep AI-assisted changes under human review.</p></article>
+<article class="card"><h3>Rigorous with data</h3><p>Leakage control, spatially blocked validation, calibrated probabilities and honest baselines. I report where a model loses as well as where it wins.</p></article>
+</div></section>
 
 <section id="experience"><h2>Experience</h2><div class="grid">
 <article class="card"><h3>Software Developer (Part-time)</h3><p class="m">Grub Direct Ltd, Broxburn · Jan 2026 – Present</p>
@@ -102,6 +109,28 @@ footer{border-top:1px solid var(--bd);padding:24px 0;color:var(--mut);font-size:
 <div><h4>Databases</h4><div class="chips"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>R2DBC</span><span>ER modelling</span></div></div>
 <div><h4>Cloud &amp; DevOps</h4><div class="chips"><span>Google Cloud</span><span>Docker &amp; Compose</span><span>GitHub Actions</span><span>Nginx</span><span>Linux / VPS</span></div></div>
 <div><h4>Practices</h4><div class="chips"><span>TDD</span><span>JUnit</span><span>Espresso</span><span>Jest</span><span>Agile</span><span>Code review</span><span>AI-assisted dev</span></div></div>
+</div></section>
+
+<section id="research"><h2>Research</h2><div class="grid">
+<article class="card"><h3>Emotion Inference from Heartbeat Signals Using Transformer Models for Mental Health Risk Screening</h3>
+<p class="m">MSc Data Science thesis · Coventry University · 2024/25 · Supervisor: Dr. Hany Atlam</p>
+<ul><li>Investigates Transformer models for ECG-based emotion recognition to support mental health risk assessment, as an alternative to conventional SVM, KNN and RNN approaches.</li>
+<li>Built a SimpleECGTransformer in PyTorch: linear embedding, learnable positional encoding and a CLS token feeding multi-head self-attention layers with residual connections and feed-forward blocks.</li>
+<li>End-to-end pipeline covering ECG preprocessing and segmentation, feature extraction and classification, evaluated on the DREAMER dataset with Leave-One-Subject-Out cross-validation.</li>
+<li>Reached an F1 of 0.84 on arousal classification (precision 0.80, recall 0.89) and about 75% accuracy across arousal, valence and dominance; valence and dominance proved much harder.</li>
+<li>Analysed limitations openly: small subject pool, single modality, overfitting risk, computational cost and class imbalance, with mitigations (dropout, early stopping, weight decay, stratified sampling) and future work on multimodal data and efficient Transformers.</li>
+<li>Ethics-approved study. Affective computing, HRV, biomedical signal processing.</li></ul>
+<div class="chips"><span>PyTorch</span><span>Transformers</span><span>ECG / HRV</span><span>DREAMER</span><span>LOSO CV</span><span>Affective computing</span></div>
+<p style="margin:14px 0 0"><a href="https://github.com/ShankarBhandari01/emotion_ineference_ecg_experiments">Experiments on GitHub →</a></p></article>
+<article class="card"><h3>Mobile Technology in Nepali Agriculture</h3>
+<p class="m">BSc (Hons) Computing dissertation · Coventry University · First Class</p>
+<ul><li>Studied how mobile technology can support farmers in Nepal, the starting point for my later agricultural early-warning work (FarmerXential and the AgroTech ML Service).</li></ul>
+<div class="chips"><span>Mobile</span><span>Agriculture</span><span>Nepal</span></div></article>
+<article class="card"><h3>Transformer from scratch</h3>
+<p class="m">Independent study</p>
+<ul><li>Implemented the Transformer architecture from first principles to understand attention mechanics before applying them to ECG signals.</li></ul>
+<div class="chips"><span>Python</span><span>Deep learning</span></div>
+<p style="margin:14px 0 0"><a href="https://github.com/ShankarBhandari01/transformer_from_scractch">Source on GitHub →</a></p></article>
 </div></section>
 
 <section id="education"><h2>Education</h2><div class="grid">
