@@ -24,7 +24,7 @@ section{padding:72px 0}h2{font-size:28px;margin:0 0 24px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:var(--card);border:1px solid var(--bd);padding:4px 12px;border-radius:99px;font-size:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:22px}
-.card h3{margin:0 0 8px}.card a{color:var(--ac)}.card p{color:var(--mut);margin:0 0 14px}
+.card h3{margin:0 0 4px}.card .m{margin:0 0 12px;font-size:14px}.card ul{margin:0 0 14px;padding-left:18px;color:var(--mut)}.card li{margin-bottom:6px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:24px}.stats div{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;color:var(--mut);font-size:14px}.stats b{display:block;font-size:26px;color:var(--ac)}.card a{color:var(--ac)}.card p{color:var(--mut);margin:0 0 14px}
 .skills h4{margin:0 0 10px;color:var(--mut);font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.05em}
 footer{border-top:1px solid var(--bd);padding:24px 0;color:var(--mut);font-size:14px}
 @media(max-width:560px){nav a.h{display:none}section{padding:52px 0}}
@@ -32,7 +32,7 @@ footer{border-top:1px solid var(--bd);padding:24px 0;color:var(--mut);font-size:
 </head>
 <body>
 <header><div class="w"><nav>
-<b>SB</b><a class="h" href="#experience">Experience</a><a href="#projects">Projects</a><a class="h" href="#skills">Skills</a><a href="#contact">Contact</a>
+<b>SB</b><a class="h" href="#experience">Experience</a><a href="#projects">Projects</a><a class="h" href="#skills">Skills</a><a class="h" href="#education">Education</a><a href="#contact">Contact</a>
 <button id="t" aria-label="Toggle theme">🌓</button></nav></div></header>
 
 <main class="w">
@@ -43,42 +43,62 @@ footer{border-top:1px solid var(--bd);padding:24px 0;color:var(--mut);font-size:
 </section>
 
 <section id="about"><h2>About</h2>
-<p>I build software that turns environmental data into decisions. My agricultural early-warning platform ingests Sentinel-2 and Sentinel-1 imagery with ERA5 data and serves calibrated crop-risk forecasts from a FastAPI service on Google Cloud. Commercially, I led a team of five delivering a retail POS system now running in 5,000+ stores, and I work across TypeScript front-ends, Kotlin and Python services, data modelling and deployment.</p></section>
+<p>I build software that turns environmental data into decisions. My agricultural early-warning platform ingests Sentinel-2 optical and Sentinel-1 radar imagery alongside ERA5 reanalysis data and serves calibrated crop-risk forecasts from a Python/FastAPI service on Google Cloud. It continues work I began in my BSc dissertation on mobile technology in Nepali agriculture.</p>
+<p>Commercially I led a team of five delivering a retail POS system now running in 5,000+ stores, and I work across the full stack: TypeScript front-ends, Kotlin and Python services, relational data modelling and deployment.</p>
+<div class="stats">
+<div><b>3+</b>years commercial experience</div><div><b>5,000+</b>stores run my POS system</div><div><b>5</b>developers led</div><div><b>7,527</b>samples in my ML model</div></div></section>
 
 <section id="experience"><h2>Experience</h2><div class="grid">
-<article class="card"><h3>Software Developer</h3><p><b>Grub Direct Ltd</b> · Jan 2026 – Present</p>
-<p>Porting a React Native POS app to native Android for EPOS terminals: thermal and kitchen printing, cash drawer, offline-first sync, and human-reviewed agent-assisted development.</p></article>
-<article class="card"><h3>Freelance Software Developer</h3><p><b>Ravintola 14 Peaks, Helsinki</b> · Jan 2025 – Present</p>
-<p>Live restaurant platform: bilingual menus, online ordering, reservations and real-time order tracking (Socket.IO + Redis, JWT, CSRF, Jest, GitHub Actions).</p></article>
-<article class="card"><h3>Android Developer</h3><p><b>SM BizSoft, Nepal</b> · Feb – Sep 2024</p>
-<p>Kotlin, Compose, MVVM and Hilt apps with offline caching tuned for low-end devices; Agile, code review and CI/CD.</p></article>
-<article class="card"><h3>Android Developer</h3><p><b>IMS Software, Nepal</b> · Mar 2022 – Jan 2024</p>
-<p>Led 5 developers through 10+ releases (~90% stability gain). Delivered BPOS, a GST-compliant POS used in 5,000+ stores; TDD cut production issues ~30%.</p></article>
+<article class="card"><h3>Software Developer (Part-time)</h3><p class="m">Grub Direct Ltd, Broxburn · Jan 2026 – Present</p>
+<ul><li>Porting a React Native point-of-sale app to native Android for dedicated EPOS terminals, with thermal receipt and kitchen printing and cash drawer control via the device SDK.</li>
+<li>Implementing offline-first behaviour so a till keeps taking and printing orders through an outage, then reconciles with the server on reconnect.</li>
+<li>Introducing agent-assisted development to the team, with every generated change human-reviewed before merge.</li></ul></article>
+<article class="card"><h3>Freelance Software Developer</h3><p class="m">Ravintola 14 Peaks, Helsinki · Jan 2025 – Present</p>
+<ul><li>Built and maintain a live restaurant platform: bilingual menus, online ordering, reservations and real-time order tracking.</li>
+<li>Socket.IO over Redis, clustered across CPU cores; secured with JWT, CSRF protection and schema validation; Jest tests in GitHub Actions.</li>
+<li>Sole client contact: requirements, support and fixes shipped without disrupting trading.</li></ul></article>
+<article class="card"><h3>Android Developer</h3><p class="m">SM BizSoft Pvt. Ltd., Nepal · Feb 2024 – Sep 2024</p>
+<ul><li>Built Kotlin apps with Jetpack Compose, MVVM and Hilt, optimising offline caching and background work for lower-end devices.</li>
+<li>Agile sprints, code reviews and GitHub Actions CI/CD.</li></ul></article>
+<article class="card"><h3>Android Developer</h3><p class="m">IMS Software Pvt. Ltd., Nepal · Mar 2022 – Jan 2024</p>
+<ul><li>Led five developers through 10+ Android releases, improving app stability by ~90%.</li>
+<li>Delivered BPOS, a GST-compliant retail billing and POS system used across 5,000+ stores, with payment gateways, barcode, card swipe, receipt printing and RFID, for clients including Patanjali India.</li>
+<li>Maintained the Patanjali SSC loyalty-card backend (Java EE, PostgreSQL); introduced TDD, cutting production issues by ~30%.</li></ul></article>
 </div></section>
 
 <section id="projects"><h2>Projects</h2><div class="grid">
-<article class="card"><h3>FarmerXential</h3>
-<p>Live multi-tenant SaaS early-warning platform for agricultural extension services across Sub-Saharan Africa. Kotlin Sentinel-2 tile server (NDVI, NDWI, cloud masking) with caching, rate limiting and single-flight coalescing, plus a CesiumJS 3D globe and Leaflet risk maps.</p>
-<div class="chips"><span>Kotlin</span><span>WebFlux</span><span>Next.js</span><span>PostgreSQL</span><span>GCP</span></div>
-<p style="margin-top:14px"><a href="https://app.lalishank.com">app.lalishank.com →</a></p></article>
-<article class="card"><h3>AgroTech ML Service</h3>
-<p>FastAPI inference service splitting risk into hazard × exposure × vulnerability. Calibrated gradient boosting trained on 7,527 samples across 185 sites, evaluated with spatially blocked splits and beating persistence on ranking (0.69 vs 0.46).</p>
+<article class="card"><h3>FarmerXential</h3><p class="m">Agricultural early-warning system · Sole developer · 2025 – Present</p>
+<ul><li>Live multi-tenant SaaS for agricultural extension services across Sub-Saharan Africa: dashboards, alerts, crop health and a Leaflet risk map.</li>
+<li>Kotlin Sentinel-2 tile server: XYZ tiles to EPSG:3857 boxes, custom evalscripts for NDVI, NDWI and true/false-colour, cloud masking and least-cloud mosaicking over a 30-day window.</li>
+<li>Cheap and safe to hit: OAuth2 token caching, persistent tile cache, per-user rate limits, Resilience4j time limits and single-flight coalescing.</li>
+<li>CesiumJS 3D globe with layers, dates and opacity blending; click any point to run inference streamed over WebSocket. Tuned rendering to cut requests per view ~4x.</li>
+<li>Reactive Kotlin/Spring WebFlux + PostgreSQL (R2DBC) with tenant isolation, audit trails and RBAC; Docker on Google Cloud behind Nginx.</li></ul>
+<div class="chips"><span>Kotlin</span><span>WebFlux</span><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>GCP</span></div>
+<p style="margin:14px 0 0"><a href="https://app.lalishank.com">Live app →</a></p></article>
+<article class="card"><h3>AgroTech ML Service</h3><p class="m">Agronomic risk inference API · 2026</p>
+<ul><li>FastAPI service splitting risk into hazard × exposure × vulnerability so each term is checkable; one feature builder serves training and serving.</li>
+<li>Calibrated gradient boosting on 7,527 real samples across 185 sites and six agro-climatic clusters; label is a future satellite observation standardised against a peer cohort to prevent leakage.</li>
+<li>Spatially blocked and forward-chaining evaluation against three baselines: beat persistence on ranking (precision@k 0.69 vs 0.46) but trailed on macro F1, so it ships as one hazard term, not the headline score.</li>
+<li>Hardened container on Google Cloud; nightly precompute cuts latency from seconds to milliseconds. Protected attributes excluded by design and used only to measure disparate impact.</li></ul>
 <div class="chips"><span>Python</span><span>FastAPI</span><span>scikit-learn</span><span>GCP</span></div>
-<p style="margin-top:14px"><a href="https://github.com/ShankarBhandari01/AgroTech-ml-service">GitHub →</a></p></article>
+<p style="margin:14px 0 0"><a href="https://github.com/ShankarBhandari01/AgroTech-ml-service">Source on GitHub →</a></p></article>
 </div></section>
 
 <section id="skills" class="skills"><h2>Skills</h2><div class="grid">
-<div><h4>Languages</h4><div class="chips"><span>Python</span><span>TypeScript</span><span>Kotlin</span><span>Java</span><span>JavaScript</span><span>SQL</span></div></div>
-<div><h4>Web &amp; Back-end</h4><div class="chips"><span>React</span><span>Next.js</span><span>Tailwind</span><span>Spring Boot / WebFlux</span><span>FastAPI</span><span>Node.js</span><span>Redis</span><span>Socket.IO</span></div></div>
-<div><h4>Android</h4><div class="chips"><span>Jetpack Compose</span><span>MVVM</span><span>Hilt</span><span>Room</span><span>Retrofit</span><span>EPOS hardware</span></div></div>
-<div><h4>Data &amp; ML</h4><div class="chips"><span>pandas</span><span>scikit-learn</span><span>TensorFlow</span><span>PyTorch</span><span>Calibration</span></div></div>
-<div><h4>Geospatial</h4><div class="chips"><span>Sentinel-1/2</span><span>ERA5</span><span>STAC</span><span>CesiumJS</span><span>Leaflet</span><span>GeoJSON</span></div></div>
-<div><h4>Cloud &amp; DevOps</h4><div class="chips"><span>Google Cloud</span><span>Docker</span><span>GitHub Actions</span><span>Linux</span><span>PostgreSQL</span><span>MongoDB</span></div></div>
+<div><h4>Languages</h4><div class="chips"><span>Python</span><span>TypeScript</span><span>JavaScript (ES6+)</span><span>Kotlin</span><span>Java</span><span>SQL</span></div></div>
+<div><h4>Web &amp; Front-end</h4><div class="chips"><span>React</span><span>Next.js 14</span><span>React Native</span><span>Tailwind</span><span>HTML5 / CSS3 / SCSS</span><span>REST / JSON</span></div></div>
+<div><h4>Back-end</h4><div class="chips"><span>Spring Boot</span><span>Spring WebFlux</span><span>FastAPI</span><span>Node.js / Express</span><span>Socket.IO</span><span>Redis</span><span>Microservices</span><span>Multi-tenancy</span></div></div>
+<div><h4>Android</h4><div class="chips"><span>Jetpack Compose</span><span>MVVM</span><span>Coroutines</span><span>Room</span><span>Hilt</span><span>Retrofit</span><span>EPOS hardware</span><span>Offline-first sync</span></div></div>
+<div><h4>Data Science &amp; ML</h4><div class="chips"><span>pandas</span><span>NumPy</span><span>scikit-learn</span><span>TensorFlow / Keras</span><span>PyTorch</span><span>Plotly</span><span>Probability calibration</span><span>Spatial cross-validation</span></div></div>
+<div><h4>Geospatial</h4><div class="chips"><span>Sentinel-1 / 2</span><span>ERA5</span><span>Sentinel Hub / STAC</span><span>NDVI, NDWI, EVI</span><span>CesiumJS</span><span>Leaflet</span><span>GeoJSON</span></div></div>
+<div><h4>Databases</h4><div class="chips"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>R2DBC</span><span>ER modelling</span></div></div>
+<div><h4>Cloud &amp; DevOps</h4><div class="chips"><span>Google Cloud</span><span>Docker &amp; Compose</span><span>GitHub Actions</span><span>Nginx</span><span>Linux / VPS</span></div></div>
+<div><h4>Practices</h4><div class="chips"><span>TDD</span><span>JUnit</span><span>Espresso</span><span>Jest</span><span>Agile</span><span>Code review</span><span>AI-assisted dev</span></div></div>
 </div></section>
 
 <section id="education"><h2>Education</h2><div class="grid">
-<article class="card"><h3>MSc Data Science</h3><p>Coventry University · 2024 – 2025</p></article>
-<article class="card"><h3>BSc (Hons) Computing, First Class</h3><p>Coventry University · 2018 – 2022</p></article>
+<article class="card"><h3>MSc Data Science</h3><p class="m">Coventry University · Sep 2024 – Nov 2025</p><p>Dissertation: emotion inference from heartbeat signals using transformer models.</p></article>
+<article class="card"><h3>BSc (Hons) Computing, First Class</h3><p class="m">Coventry University · Nov 2018 – Feb 2022</p><p>Dissertation: mobile technology in Nepali agriculture. IBM Mastery Award in AI Analyst.</p></article>
 </div></section>
 
 <section id="contact"><h2>Contact</h2>
